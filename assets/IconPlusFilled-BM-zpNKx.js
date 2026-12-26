@@ -1,0 +1,1 @@
+import{V as e}from"./index-T9x_79QH.js";var t=e(`filled`,`plus-filled`,`PlusFilled`,[[`path`,{d:`M12 4a1 1 0 0 1 1 1v6h6a1 1 0 0 1 0 2h-6v6a1 1 0 0 1 -2 0v-6h-6a1 1 0 0 1 0 -2h6v-6a1 1 0 0 1 1 -1`,key:`svg-0`}]]);export{t};
